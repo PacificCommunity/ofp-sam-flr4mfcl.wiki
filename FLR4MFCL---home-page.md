@@ -1,5 +1,7 @@
 Welcome to the ofp-sam-flr4mfcl wiki! In these pages we will try to lay out the design and structure of the package. We do not intend to provide a comprehensive description of the code here, but rather to give an overview of the package design along with a number of example scripts to demonstrate functionality.
 
+In the description that follows we assume some familiarity with MFCL and its various input and output files. If you don't know much about MFCL you can find out more [here](https://mfcl.spc.int/).
+
 NOTE: These pages are under development and not all links are currently working.
 
 ## FLR4MFCL design
