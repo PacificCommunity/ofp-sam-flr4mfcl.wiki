@@ -3,6 +3,7 @@ Welcome to the ofp-sam-flr4mfcl wiki! In these pages we will try to lay out the 
 NOTE: These pages are under development and not all links are currently working.
 
 ## FLR4MFCL design
+The code follows an object oriented design structured predominantly around the various input and output files of MFCL with a range of methods and functions that perform actions on those objects. The code follows a similar design to that of FLR and makes extensive use of the FLQuant object as the basic data structure from which more complex classes are constructed. The functionality of the FLQuant object is inherited directly from the FLCore package. However, the use of FLR does not extend much beyond the FLQuant. The remaining classes of FLR do not feature in FLR4MFCL.
 
 
 
