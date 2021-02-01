@@ -5,7 +5,28 @@ NOTE: These pages are under development and not all links are currently working.
 ## FLR4MFCL design
 The code follows an object oriented design structured predominantly around the various input and output files of MFCL with a range of methods and functions that perform actions on those objects. The code follows a similar design to that of FLR and makes extensive use of the FLQuant object as the basic data structure from which more complex classes are constructed. The functionality of the FLQuant object is inherited directly from the FLCore package. However, the use of FLR does not extend much beyond the FLQuant. The remaining classes of FLR do not feature in FLR4MFCL.
 
+Each input file is represented by a _class_ that comprises a number of _slots_ to hold specific information. In the example below the 'frq' object is of class MFCLFrq and contains all of the necessary information to represent an MFCL .frq input file.
 
+```{r}
+> class(frq)
+[1] "MFCLFrq"
+attr(,"package")
+[1] "FLR4MFCL"
+'''
+
+```{r}
+> slotNames(frq)
+ [1] "n_regions"         "n_fisheries"       "n_tag_groups"      "n_recs_yr"         "rec_month"        
+ [6] "generic_diffusion" "frq_age_len"       "frq_version"       "region_size"       "region_fish"      
+[11] "move_matrix"       "data_flags"        "season_flags"      "n_move_yr"         "move_weeks"       
+[16] "range"             "lf_range"          "age_nage"          "freq"             
+```
+
+```{r}
+> n_regions(frq)
+[1] 8
+> n_regions(frq) <- 8
+```
 
 ## Getting Started
 
