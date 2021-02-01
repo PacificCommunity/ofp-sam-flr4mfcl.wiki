@@ -12,7 +12,7 @@ Each input file is represented by a _class_ that comprises a number of _slots_ t
 [1] "MFCLFrq"
 attr(,"package")
 [1] "FLR4MFCL"
-'''
+```
 
 ```{r}
 > slotNames(frq)
@@ -22,6 +22,7 @@ attr(,"package")
 [16] "range"             "lf_range"          "age_nage"          "freq"             
 ```
 
+The individual _slots_ of each class can be accessed, and modified, using slot accessor functions as below.
 ```{r}
 > n_regions(frq)
 [1] 8
