@@ -17,11 +17,15 @@ attr(,"package")
 ```
 
 ```{r}
-> slotNames(frq)
- [1] "n_regions"         "n_fisheries"       "n_tag_groups"      "n_recs_yr"         "rec_month"        
- [6] "generic_diffusion" "frq_age_len"       "frq_version"       "region_size"       "region_fish"      
-[11] "move_matrix"       "data_flags"        "season_flags"      "n_move_yr"         "move_weeks"       
-[16] "range"             "lf_range"          "age_nage"          "freq"             
+> getSlots(class(frq))
+        n_regions       n_fisheries      n_tag_groups         n_recs_yr         rec_month generic_diffusion 
+        "numeric"         "numeric"         "numeric"         "numeric"         "numeric"         "logical" 
+      frq_age_len       frq_version       region_size       region_fish       move_matrix        data_flags 
+        "logical"         "numeric"         "FLQuant"         "FLQuant"          "matrix"          "matrix" 
+     season_flags         n_move_yr        move_weeks             range          lf_range          age_nage 
+         "matrix"         "numeric"         "numeric"         "numeric"         "numeric"         "numeric" 
+             freq 
+     "data.frame" 
 ```
 
 The individual _slots_ of each class can be accessed, and modified, using slot accessor functions as below.
