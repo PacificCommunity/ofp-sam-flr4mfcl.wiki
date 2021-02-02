@@ -40,7 +40,7 @@ The individual _slots_ of each class can be accessed, and modified, using slot a
 ### Reading and writing objects
 Basic read functions are provided for all of the standard MFCL input files (.ini, .frq, .tag files) as well as many, though not all, of the MFCL output files (.par, .rep, ...). A wide range of model configurations and data types can be accommodated by MFCL making the input files highly complex and variable between different assessments. In addition, MFCL is constantly being updated with ever more features such that the format and structure of the input and output files continues to evolve over time. The read and write functions within MFCL are continuously updated to work for the most recent assessments for the key tuna species. Back compatability with earlier input file formats is not guaranteed. Similarly compatability with other assessed species (eg. oceanic whitetip shark) cannot be guaranteed.
 
-The following code example reads in the stock assessment data for the 2019 WCPO skipjack assessment (from one of the grid models), to create the ini, frq and tag input objects and the resulting par and rep output objects.
+The following code example reads in the stock assessment data for the 2019 WCPO skipjack assessment (from one of the grid models), to create the ini, frq and tag objects (inputs) and the par and rep objects (outputs). Files for the 54 model grid will be downloaded, so this may take a little while.
 
 ```{r}
 library(FLR4MFCL)
