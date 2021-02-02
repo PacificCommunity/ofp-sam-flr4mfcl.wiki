@@ -35,7 +35,7 @@ The individual _slots_ of each class can be accessed, and modified, using slot a
 > n_regions(frq) <- 8
 ```
 
-Using a hierarchical design complex objects can be constructed from simpler base classes. For example an object of class MFCLPar() is made up of several smaller (parent) classes that represent the biological parameters (MFCLBiol), the flag settings (MFCLFlags), the tag reporting data (MFCLTagRep), etc. 
+Using a hierarchical design, complex objects can be constructed from simpler base classes. For example an object of class MFCLPar() is made up of several smaller (parent) classes representing the biological parameters (MFCLBiol), the flag settings (MFCLFlags), the tag reporting data (MFCLTagRep), etc. etc. Methods written for parent classes are inherited by any child class constructed from them.
 
 ```{r}
 > par <- MFCLPar()    # the MFCLPar constructor
