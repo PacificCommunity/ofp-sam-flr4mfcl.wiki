@@ -1,0 +1,1 @@
+The procedure for running projections in MFCL is described in the [MFCL user guide](https://mfcl.spc.int/index.php?option=com_jdownloads&Itemid=116&view=viewdownload&catid=3&cid=195). Many options exist for running either deterministic or stochastic projections. In this example we will demonstrate running some relatively simple projections using FLR4MFCL.
